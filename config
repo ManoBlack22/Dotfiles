@@ -1,0 +1,233 @@
+# ----------------------------
+# CONFIGURAÇÃO PRINCIPAL DO I3
+# ----------------------------
+
+# Tecla Mod (Mod1 = Alt, Mod4 = Super/Windows)
+set $mod Mod1 
+
+# Fonte padrão
+font pango:monospace 8
+
+# Layout do teclado (ABNT2)
+#não encontrei, tenho que ver sobre isso depois
+
+# Wallpaper (pode trocar o caminho da imagem)
+exec --no-startup-id feh --bg-scale ~/Imagens/Lain.jpg
+
+# Compositor (animações e transparência)
+exec --no-startup-id picom
+
+# Autostart de aplicações no tray
+exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
+exec --no-startup-id nm-applet
+
+# Dex = inicia apps do autostart padrão do sistema
+exec --no-startup-id dex --autostart --environment i3
+
+# Executa o Pywal e restaura as cores definidas com ele, com base no wallpaper
+exec --no-startup-id wal -R
+
+# Atalho para abrir Flameshot no modo interativo
+bindsym Print exec --no-startup-id flameshot gui
+
+# Captura a tela inteira e salva em ~/Imagens
+bindsym Shift+Print exec --no-startup-id flameshot full -p ~/Imagens
+
+
+
+# ---------------
+# AJUSTES VISUAIS
+# ---------------
+
+# Removar barra de título e ajustar bordas
+new_window pixel
+new_float pixel
+
+# Gaps entre janelas
+gaps inner 15
+gaps outer 10
+
+
+
+# ------------------
+# ATALHOS DO SISTEMA
+# ------------------
+
+# Terminal
+bindsym Mod1+Return exec alacritty
+
+# Fechar janela
+bindsym Mod1+Shift+q kill
+
+# Reinicar / Recarregar i3
+bindsym Mod1+Shift+c reload
+bindsym Mod1+Shift+r restart
+
+# Sair do i3
+bindsym Mod1+Shift+e exec "i3-nagbar -t warning -m 'Deseja realmente sair do i3?' -B 'Sim' 'i3-msg exit'"
+
+# Menu  de aplicações (irá substituir por rofi depois)
+bindsym Mod1+d exec --no-startup-id dmenu_run
+
+
+
+# --------------------------
+# MOVIMENTAÇÃO ENTRE JANELAS
+# --------------------------
+
+# Definir variável com $
+set $up h
+set $down k
+set $left j
+set $right l
+
+# Mudar foco
+bindsym Mod1+$left focus left
+bindsym Mod1+$down focus down
+bindsym Mod1+$up focus up
+bindsym Mod1+$right focus right
+
+# Alternativa: usar as teclas de seta para mover o foco da janela
+bindsym Mod1+Left focus left
+bindsym Mod1+Down focus down
+bindsym Mod1+Up focus up
+bindsym Mod1+Right focus right
+
+# Mover Janelas
+bindsym Mod1+Shift+$left move left
+bindsym Mod1+Shift+$down move down
+bindsym Mod1+Shift+$up move up
+bindsym Mod1+Shift+$right move right
+
+# Outra opção: usar as teclas de seta do teclado:
+bindsym Mod1+Shift+Left move left
+bindsym Mod1+Shift+Down move down
+bindsym Mod1+Shift+Up move up
+bindsym Mod1+Shift+Right move right
+
+# Alternar entre janelas flutuantes/tiling
+bindsym Mod1+space focus mode_toggle
+bindsym Mod1+Shift+space floating toggle
+
+# Fullscreen
+bindsym Mod1+f fullscreen toggle
+
+# Layouts (empilhado, abas, split)
+bindsym Mod1+s layout stacking
+bindsym Mod1+w layout tabbed
+bindsym Mod1+e layout toggle split
+
+# Slipt horizontal e vertical
+bindsym Mod1+c split h
+bindsym Mod1+v split v
+
+
+
+# ----------
+# WORKSPACES 
+# ----------
+
+# Definição dos workspaces
+set $ws1 "1"
+set $ws2 "2"
+set $ws3 "3"
+set $ws4 "4"
+set $ws5 "5"
+set $ws6 "6"
+set $ws7 "7"
+set $ws8 "8"
+set $ws9 "9"
+set $ws10 "10"
+
+# Trocar entre workspaces
+bindsym Mod1+1 workspace number $ws1
+bindsym Mod1+2 workspace number $ws2
+bindsym Mod1+3 workspace number $ws3
+bindsym Mod1+4 workspace number $ws4
+bindsym Mod1+5 workspace number $ws5
+bindsym Mod1+6 workspace number $ws6
+bindsym Mod1+7 workspace number $ws7
+bindsym Mod1+8 workspace number $ws8
+bindsym Mod1+9 workspace number $ws9
+bindsym Mod1+0 workspace number $ws10
+
+# Mover janelas entre workspaces
+bindsym Mod1+Shift+1 move container to workspace number $ws1
+bindsym Mod1+Shift+2 move container to workspace number $ws2
+bindsym Mod1+Shift+3 move container to workspace number $ws3
+bindsym Mod1+Shift+4 move container to workspace number $ws4
+bindsym Mod1+Shift+5 move container to workspace number $ws5
+bindsym Mod1+Shift+6 move container to workspace number $ws6
+bindsym Mod1+Shift+7 move container to workspace number $ws7
+bindsym Mod1+Shift+8 move container to workspace number $ws8
+bindsym Mod1+Shift+9 move container to workspace number $ws9
+bindsym Mod1+Shift+0 move container to workspace number $ws10
+
+
+
+# -------------------------
+# MODO DE REDIMENSIONAMENTO
+# -------------------------
+
+mode "resize" {
+    bindsym Left resize shrink width 10 pxor 10 ppt
+    bindsym Down resize shrink width 10 pxor 10 ppt
+    bindsym Up resize shrink width 10 pxor 10 ppt
+    bindsym Right resize shrink width 10 pxor 10 ppt
+
+    bindsym Return mode "default"
+    bindsym Escape mode "default"
+}
+bindsym Mod1+r mode "resize"
+
+
+
+# ------------------------------
+# CONTROLE DE ÁUDIO (PulseAudio)
+# ------------------------------
+
+set $refresh_i3status killall -SIGUSR1 i3status
+bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10% && $refresh_i3status
+bindsym XF86AudioLowerVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -10% && $refresh_i3status
+bindsym XF86AudioMute exec --no-startup-id pactl set-sink-mute @DEFAULT_SINK@ toggle && $refresh_i3status
+bindsym XF86AudioMicMute exec --no-startup-id pactl set-source-mute @DEFAULT_SOURCE@ toggle && $refresh_i3status
+
+
+
+# ---------------------------------
+# BARRA INFERIOR (i3bar temporária)
+# ---------------------------------
+
+bar {
+        status_command i3status
+}
+
+
+
+# ------------------------
+# COMPORTAMENTO DE JANELAS
+# ------------------------
+
+floating_modifier Mod1
+tiling_drag modifier titlebar
+
+
+
+# ------------------------------------
+# ORGANIZAÇÃO / CONTROLE DE CONTAINERS
+# ------------------------------------
+
+bindsym Mod1+a focus parent
+bindsym Mod1+z focus child
+
+
+
+# -------------------------------
+# JANELAS FLUTUANTES / SCRATCHPAD
+# -------------------------------
+
+bindsym Mod1+Shift+minus move scratchpad
+bindsym Mod1+minus scratchpad show
+
+
+
