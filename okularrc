@@ -1,0 +1,17 @@
+[Desktop Entry]
+FullScreen=false
+
+[General]
+LockSidebar=true
+ShowSidebar=true
+
+[Recent Files]
+File1[$e]=$HOME/Downloads/Tanenbaum Rede de Computadores 6a.pdf
+File2[$e]=$HOME/Downloads/Fundamentos de Sistemas Operacionais, 9_a edição -- Abraham Silberschatz, Peter Baer Galvin & Greg Gagne -- Rio de Janeiro, 2015 -- LTC-LIVROS -- 9781118063330 -- 53df5a29a79765badf1556d5a224f5d7 -- Anna’s Archive.pdf
+File3[$e]=$HOME/Downloads/Um_Curso_de_Cálculo_Vol_01_Hamilton.pdf
+Name1[$e]=Tanenbaum Rede de Computadores 6a.pdf
+Name2[$e]=Fundamentos de Sistemas Operacionais, 9_a edição -- Abraham Silberschatz, Peter Baer Galvin & Greg Gagne -- Rio de Janeiro, 2015 -- LTC-LIVROS -- 9781118063330 -- 53df5a29a79765badf1556d5a224f5d7 -- Anna’s Archive.pdf
+Name3[$e]=Um_Curso_de_Cálculo_Vol_01_Hamilton.pdf
+
+[UiSettings]
+ColorScheme=Breeze Escuro

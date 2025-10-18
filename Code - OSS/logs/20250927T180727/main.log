@@ -1,0 +1,14 @@
+2025-09-27 18:07:27.810 [info] update#setState disabled
+2025-09-27 18:07:27.812 [info] update#ctor - updates are disabled as there is no update URL
+2025-09-27 18:07:42.532 [info] Extension host with pid 6107 exited with code: 0, signal: unknown.
+2025-09-27 18:08:23.150 [info] Extension host with pid 6160 exited with code: 0, signal: unknown.
+2025-09-27 18:08:23.193 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 6148]: crashed with code 15 and reason 'killed'
+2025-09-27 18:14:21.476 [info] Extension host with pid 6215 exited with code: 0, signal: unknown.
+2025-09-28 01:40:00.261 [warning] No ptyHost heartbeat after 6 seconds
+2025-09-28 11:19:10.235 [warning] No ptyHost heartbeat after 6 seconds
+2025-09-28 14:27:10.984 [info] Extension host with pid 6629 exited with code: 0, signal: unknown.
+2025-09-28 14:27:31.187 [info] Extension host with pid 10470 exited with code: 0, signal: unknown.
+2025-09-28 15:33:24.387 [info] Extension host with pid 10501 exited with code: 0, signal: unknown.
+2025-09-28 15:33:24.480 [error] [UtilityProcess id: 2, type: fileWatcher, pid: 10513]: crashed with code 15 and reason 'killed'
+2025-09-28 18:11:44.506 [warning] No ptyHost heartbeat after 6 seconds
+2025-09-28 19:25:11.593 [info] Extension host with pid 11486 exited with code: 0, signal: unknown.

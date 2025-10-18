@@ -1,0 +1,186 @@
+2025-09-27 18:14:18.964 [info] [principal] Nível de log: Info
+2025-09-27 18:14:18.964 [info] [principal] Validando o git encontrado em: "git"
+2025-09-27 18:14:18.964 [info] [principal] Usando git "2.51.0" de "git"
+2025-09-27 18:14:18.964 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-27 18:14:18.964 [info] > git rev-parse --show-toplevel [24ms]
+2025-09-27 18:14:18.967 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [4ms]
+2025-09-27 18:14:18.999 [info] [Model][openRepository] Opened repository (path): /home/Thorin/projetos/BaixarSong
+2025-09-27 18:14:18.999 [info] [Model][openRepository] Opened repository (real path): /home/Thorin/projetos/BaixarSong
+2025-09-27 18:14:18.999 [info] [Model][openRepository] Opened repository (kind): repository
+2025-09-27 18:14:19.023 [info] > git rev-parse --show-toplevel [5ms]
+2025-09-27 18:14:19.024 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-27 18:14:19.025 [info] > git config --get commit.template [14ms]
+2025-09-27 18:14:19.038 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-27 18:14:19.057 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [21ms]
+2025-09-27 18:14:19.058 [warning] [Git][getBranch] No such branch: master
+2025-09-27 18:14:19.186 [info] > git status -z -uall [110ms]
+2025-09-27 18:14:19.186 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [96ms]
+2025-09-27 18:14:19.215 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [15ms]
+2025-09-27 18:14:19.215 [warning] [Git][getBranch] No such branch: master
+2025-09-27 18:14:19.216 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2025-09-27 18:14:19.226 [info] > git config --get commit.template [13ms]
+2025-09-27 18:14:19.235 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-27 18:14:19.238 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-09-27 18:14:19.238 [warning] [Git][getBranch] No such branch: master
+2025-09-27 18:14:19.257 [info] > git status -z -uall [13ms]
+2025-09-27 18:14:19.260 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-09-27 18:14:19.551 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-28 14:19:24.082 [info] > git rev-parse --show-toplevel [4ms]
+2025-09-28 14:19:35.661 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 14:24:10.720 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 14:24:45.186 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 14:25:00.929 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 14:25:45.339 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-28 14:25:45.871 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 14:26:59.760 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 14:27:14.748 [info] [principal] Nível de log: Info
+2025-09-28 14:27:14.749 [info] [principal] Validando o git encontrado em: "git"
+2025-09-28 14:27:14.749 [info] [principal] Usando git "2.51.0" de "git"
+2025-09-28 14:27:14.749 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-28 14:27:14.749 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-28 14:27:34.890 [info] [principal] Nível de log: Info
+2025-09-28 14:27:34.890 [info] [principal] Validando o git encontrado em: "git"
+2025-09-28 14:27:34.890 [info] [principal] Usando git "2.51.0" de "git"
+2025-09-28 14:27:34.890 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-28 14:27:34.890 [info] > git rev-parse --show-toplevel [38ms]
+2025-09-28 14:27:34.918 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [18ms]
+2025-09-28 14:27:34.962 [info] [Model][openRepository] Opened repository (path): /home/Thorin/Estudo/GitCurso/Mercado
+2025-09-28 14:27:34.962 [info] [Model][openRepository] Opened repository (real path): /home/Thorin/Estudo/GitCurso/Mercado
+2025-09-28 14:27:34.963 [info] [Model][openRepository] Opened repository (kind): repository
+2025-09-28 14:27:34.970 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-28 14:27:34.999 [info] > git config --get commit.template [12ms]
+2025-09-28 14:27:35.010 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-28 14:27:35.012 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/compras refs/remotes/compras [4ms]
+2025-09-28 14:27:35.058 [info] > git status -z -uall [20ms]
+2025-09-28 14:27:35.060 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2025-09-28 14:27:35.173 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/compras refs/remotes/compras [43ms]
+2025-09-28 14:27:35.194 [info] > git config --get --local branch.compras.vscode-merge-base [13ms]
+2025-09-28 14:27:35.194 [warning] [Git][config] git config failed: Failed to execute git
+2025-09-28 14:27:35.207 [info] > git config --get commit.template [16ms]
+2025-09-28 14:27:35.212 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-28 14:27:35.222 [info] > git reflog compras --grep-reflog=branch: Created from *. [20ms]
+2025-09-28 14:27:35.232 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/compras refs/remotes/compras [13ms]
+2025-09-28 14:27:35.249 [info] > git status -z -uall [10ms]
+2025-09-28 14:27:35.250 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [22ms]
+2025-09-28 14:27:35.255 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2025-09-28 14:27:35.402 [info] > git show --textconv :alimentos.txt [11ms]
+2025-09-28 14:27:35.405 [info] > git ls-files --stage -- alimentos.txt [4ms]
+2025-09-28 14:27:35.415 [info] > git cat-file -s 873b7468d108ff4e24ca213fca4787a755839b5c [3ms]
+2025-09-28 14:27:35.491 [info] > git check-ignore -v -z --stdin [8ms]
+2025-09-28 14:27:35.639 [info] > git blame --root --incremental 131c3f28b872cd2851a7051364f65e66bf88ca3c -- alimentos.txt [4ms]
+2025-09-28 14:27:36.648 [info] > git check-ignore -v -z --stdin [6ms]
+2025-09-28 14:27:42.730 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [160ms]
+2025-09-28 14:27:53.848 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 14:27:53.848 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 14:27:54.889 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 14:27:54.889 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 14:27:58.646 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 14:27:58.646 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 14:28:11.103 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 14:28:11.103 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 14:28:12.888 [info] > git show --textconv :alimentos.txt [8ms]
+2025-09-28 14:28:12.890 [info] > git ls-files --stage -- alimentos.txt [3ms]
+2025-09-28 14:28:12.899 [info] > git cat-file -s 873b7468d108ff4e24ca213fca4787a755839b5c [2ms]
+2025-09-28 14:28:15.166 [info] > git diff-tree -r --name-status -z --diff-filter=ADMR --find-renames=50% 9b9e0498cfce4082b36d01384dcbb8de198fc006 e9bdd8a253ff6f34c71a4cda89040b8e7c5f4bbe [4ms]
+2025-09-28 14:28:15.708 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-28 14:28:17.562 [info] > git show --textconv 9b9e0498cfce4082b36d01384dcbb8de198fc006:alimentos.txt [30ms]
+2025-09-28 14:28:17.562 [info] > git show --textconv e9bdd8a253ff6f34c71a4cda89040b8e7c5f4bbe:alimentos.txt [21ms]
+2025-09-28 14:28:17.563 [info] > git ls-tree -l 9b9e0498cfce4082b36d01384dcbb8de198fc006 -- alimentos.txt [12ms]
+2025-09-28 14:28:17.570 [info] > git ls-tree -l e9bdd8a253ff6f34c71a4cda89040b8e7c5f4bbe -- alimentos.txt [10ms]
+2025-09-28 14:28:18.082 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-28 14:28:20.065 [info] > git diff-tree -r --name-status -z --diff-filter=ADMR --find-renames=50% b884519d4c7471b05c714d3fcc28ed4d527e6f38 9b9e0498cfce4082b36d01384dcbb8de198fc006 [3ms]
+2025-09-28 14:28:20.620 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-28 14:28:38.998 [info] > git hash-object -t tree /dev/null [4ms]
+2025-09-28 14:28:39.012 [info] > git diff-tree -r --name-status -z --diff-filter=ADMR --find-renames=50% 4b825dc642cb6eb9a060e54bf8d69288fbee4904 b24b68a8da3458e0a3552801bd871ee85998ab2a [4ms]
+2025-09-28 14:28:39.541 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-28 14:28:40.871 [info] > git show --textconv b24b68a8da3458e0a3552801bd871ee85998ab2a:alimetos.txt [10ms]
+2025-09-28 14:28:40.877 [info] > git ls-tree -l b24b68a8da3458e0a3552801bd871ee85998ab2a -- alimetos.txt [7ms]
+2025-09-28 14:28:41.390 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-28 14:28:42.264 [info] > git show --textconv b24b68a8da3458e0a3552801bd871ee85998ab2a:quintal.txt [11ms]
+2025-09-28 14:28:42.269 [info] > git ls-tree -l b24b68a8da3458e0a3552801bd871ee85998ab2a -- quintal.txt [6ms]
+2025-09-28 14:28:42.784 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-28 14:28:47.584 [info] > git diff-tree -r --name-status -z --diff-filter=ADMR --find-renames=50% e9bdd8a253ff6f34c71a4cda89040b8e7c5f4bbe 131c3f28b872cd2851a7051364f65e66bf88ca3c [5ms]
+2025-09-28 14:28:48.129 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-28 14:28:51.635 [info] > git show --textconv b884519d4c7471b05c714d3fcc28ed4d527e6f38:alimentos.txt [30ms]
+2025-09-28 14:28:51.635 [info] > git show --textconv 9b9e0498cfce4082b36d01384dcbb8de198fc006:alimentos.txt [21ms]
+2025-09-28 14:28:51.635 [info] > git ls-tree -l b884519d4c7471b05c714d3fcc28ed4d527e6f38 -- alimentos.txt [11ms]
+2025-09-28 14:28:51.640 [info] > git ls-tree -l 9b9e0498cfce4082b36d01384dcbb8de198fc006 -- alimentos.txt [7ms]
+2025-09-28 14:28:52.153 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-28 14:28:57.410 [info] > git show --textconv 131c3f28b872cd2851a7051364f65e66bf88ca3c:.gitignore [11ms]
+2025-09-28 14:28:57.417 [info] > git ls-tree -l 131c3f28b872cd2851a7051364f65e66bf88ca3c -- .gitignore [8ms]
+2025-09-28 14:28:57.929 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-28 14:28:59.308 [info] > git show --textconv :alimentos.txt [16ms]
+2025-09-28 14:28:59.311 [info] > git ls-files --stage -- alimentos.txt [5ms]
+2025-09-28 14:28:59.324 [info] > git cat-file -s 873b7468d108ff4e24ca213fca4787a755839b5c [6ms]
+2025-09-28 14:29:10.275 [info] > git ls-tree -l 131c3f28b872cd2851a7051364f65e66bf88ca3c -- .gitignore [2ms]
+2025-09-28 14:29:15.641 [info] > git show --textconv :alimentos.txt [11ms]
+2025-09-28 14:29:15.644 [info] > git ls-files --stage -- alimentos.txt [4ms]
+2025-09-28 14:29:15.656 [info] > git cat-file -s 873b7468d108ff4e24ca213fca4787a755839b5c [4ms]
+2025-09-28 14:29:16.753 [info] > git show --textconv :melhoresmercados [8ms]
+2025-09-28 14:29:16.755 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/Thorin/Estudo/GitCurso/Mercado/melhoresmercados.git?%7B%22path%22%3A%22%2Fhome%2FThorin%2FEstudo%2FGitCurso%2FMercado%2Fmelhoresmercados%22%2C%22ref%22%3A%22%22%7D
+2025-09-28 14:29:16.758 [info] > git ls-files --stage -- melhoresmercados [6ms]
+2025-09-28 14:29:16.759 [warning] [GitFileSystemProvider][stat] File not found - git:/home/Thorin/Estudo/GitCurso/Mercado/melhoresmercados.git?%7B%22path%22%3A%22%2Fhome%2FThorin%2FEstudo%2FGitCurso%2FMercado%2Fmelhoresmercados%22%2C%22ref%22%3A%22%22%7D
+2025-09-28 14:29:18.590 [info] > git show --textconv :quintal.txt [12ms]
+2025-09-28 14:29:18.592 [info] > git ls-files --stage -- quintal.txt [4ms]
+2025-09-28 14:29:18.606 [info] > git cat-file -s 10ebee1cb43d9c4e3164d08bc2d83db2d86f668f [4ms]
+2025-09-28 15:33:16.016 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-28 15:33:16.017 [info] > git config --get commit.template [13ms]
+2025-09-28 15:33:16.022 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [7ms]
+2025-09-28 15:33:16.050 [info] > git status -z -uall [19ms]
+2025-09-28 15:33:16.050 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [10ms]
+2025-09-28 15:33:16.071 [info] > git ls-files --stage -- quintal.txt [23ms]
+2025-09-28 15:33:16.081 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2025-09-28 15:33:16.095 [info] > git config --get --local branch.master.vscode-merge-base [4ms]
+2025-09-28 15:33:16.095 [warning] [Git][config] git config failed: Failed to execute git
+2025-09-28 15:33:16.101 [info] > git cat-file -s 10ebee1cb43d9c4e3164d08bc2d83db2d86f668f [22ms]
+2025-09-28 15:33:16.114 [info] > git show --textconv :quintal.txt [2ms]
+2025-09-28 15:33:16.131 [info] > git reflog master --grep-reflog=branch: Created from *. [30ms]
+2025-09-28 15:33:21.096 [info] [Git][getRemotes] No remotes found in the git config file
+2025-09-28 15:33:21.097 [info] > git config --get commit.template [10ms]
+2025-09-28 15:33:21.098 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-09-28 15:33:21.118 [info] > git status -z -uall [12ms]
+2025-09-28 15:33:21.120 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-09-28 15:33:28.038 [info] [principal] Nível de log: Info
+2025-09-28 15:33:28.038 [info] [principal] Validando o git encontrado em: "git"
+2025-09-28 15:33:28.038 [info] [principal] Usando git "2.51.0" de "git"
+2025-09-28 15:33:28.038 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-28 15:33:28.038 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-28 19:23:34.107 [info] > git rev-parse --show-toplevel [4ms]
+2025-09-28 19:23:34.107 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:25:17.738 [info] [principal] Nível de log: Info
+2025-09-28 19:25:17.738 [info] [principal] Validando o git encontrado em: "git"
+2025-09-28 19:25:17.738 [info] [principal] Usando git "2.51.0" de "git"
+2025-09-28 19:25:17.738 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-28 19:25:17.738 [info] > git rev-parse --show-toplevel [23ms]
+2025-09-28 19:25:17.738 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:25:17.747 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 19:25:17.747 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:25:17.754 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 19:25:17.754 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:25:17.755 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-28 19:25:18.735 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 19:25:18.735 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:26:14.314 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 19:26:14.314 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:26:23.509 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-28 19:26:23.509 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:26:49.182 [info] > git rev-parse --show-toplevel [8ms]
+2025-09-28 19:26:49.182 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:27:38.857 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 19:27:38.857 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-09-28 19:28:28.279 [info] > git rev-parse --show-toplevel [2ms]
+2025-09-28 19:28:28.279 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

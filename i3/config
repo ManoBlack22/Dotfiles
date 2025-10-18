@@ -1,0 +1,242 @@
+# ==============================================
+# Configuração principal do i3wm (v4)
+# Baseada no arquivo gerado pelo i3-config-wizard,
+# adaptada e comentada em português no estilo do GitHub
+# https://github.com/ManoBlack22/Dotfiles
+# ==============================================
+
+# Tecla modificadora principal (Mod4 = tecla Super/Windows)
+set $mod Mod4
+
+# Fonte utilizada nos títulos das janelas e na barra
+font pango:monospace 8
+# Alternativa com mais suporte a unicode
+# font pango:DejaVu Sans Mono 8
+
+bindsym XF86MonBrightnessDown exec /bin/brightness-xrandr.sh down
+bindsym XF86MonBrightnessUp exec /bin/brightness-xrandr.sh up
+
+
+# Diminui brilho (xrandr)
+#bindsym XF86MonBrightnessDown exec xrandr --output LVDS-1 --brightness 0.7
+
+# Aumenta brilho (xrandr)
+#bindsym XF86MonBrightnessUp exec xrandr --output LVDS-1 --brightness 1.0
+
+
+# ==============================================
+# Auto-inicialização de aplicativos
+# ==============================================
+
+# Inicia aplicativos XDG autostart usando o 'dex'
+exec --no-startup-id dex --autostart --environment i3
+
+# Bloqueio de tela antes do sistema entrar em suspensão
+exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork
+
+# Gerenciador de redes sem fio
+exec --no-startup-id nm-applet
+
+# Controle de volume via PulseAudio
+set $refresh_i3status killall -SIGUSR1 i3status
+bindsym XF86AudioRaiseVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +10% && $refresh_i3status
+bindsym XF86AudioLowerVolume exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -10% && $refresh_i3status
+bindsym XF86AudioMute exec --no-startup-id pactl set-sink-mute @DEFAULT_SINK@ toggle && $refresh_i3status
+bindsym XF86AudioMicMute exec --no-startup-id pactl set-source-mute @DEFAULT_SOURCE@ toggle && $refresh_i3status
+
+# ==============================================
+# Configurações de janelas
+# ==============================================
+
+# Tecla modificadora para mover janelas flutuantes
+floating_modifier $mod
+
+# Permite arrastar janelas em modo tile via título ou com mouse + modifier
+tiling_drag modifier titlebar
+
+# Terminal padrão
+bindsym $mod+Return exec i3-sensible-terminal
+
+# Fechar janela focada
+bindsym $mod+Shift+q kill
+
+# Launcher de aplicativos
+bindsym $mod+d exec --no-startup-id dmenu_run
+# Alternativa moderna: rofi
+# bindcode $mod+40 exec "rofi -modi drun,run -show drun"
+# bindcode $mod+40 exec --no-startup-id i3-dmenu-desktop
+
+# ==============================================
+# Movimentação e foco entre janelas
+# ==============================================
+
+# Foco entre janelas usando hjkl
+bindsym $mod+j focus left
+bindsym $mod+k focus down
+bindsym $mod+l focus up
+bindsym $mod+semicolon focus right
+
+# Alternativa usando setas
+bindsym $mod+Left focus left
+bindsym $mod+Down focus down
+bindsym $mod+Up focus up
+bindsym $mod+Right focus right
+
+# Movimentação de janelas focadas
+bindsym $mod+Shift+j move left
+bindsym $mod+Shift+k move down
+bindsym $mod+Shift+l move up
+bindsym $mod+Shift+semicolon move right
+
+# Alternativa usando setas
+bindsym $mod+Shift+Left move left
+bindsym $mod+Shift+Down move down
+bindsym $mod+Shift+Up move up
+bindsym $mod+Shift+Right move right
+
+# ==============================================
+# Layout de janelas
+# ==============================================
+
+# Split horizontal e vertical
+bindsym $mod+h split h
+bindsym $mod+v split v
+
+# Tela cheia
+bindsym $mod+f fullscreen toggle
+
+# Layout de containers: empilhado, abas ou toggle split
+bindsym $mod+s layout stacking
+bindsym $mod+w layout tabbed
+bindsym $mod+e layout toggle split
+
+# Toggle tiling/flutuante
+bindsym $mod+Shift+space floating toggle
+
+# Alterna foco entre tiling/flutuante
+bindsym $mod+space focus mode_toggle
+
+# Foco no container pai
+bindsym $mod+a focus parent
+
+# ==============================================
+# Workspaces
+# ==============================================
+
+# Definição dos nomes das workspaces
+set $ws1 "1"
+set $ws2 "2"
+set $ws3 "3"
+set $ws4 "4"
+set $ws5 "5"
+set $ws6 "6"
+set $ws7 "7"
+set $ws8 "8"
+set $ws9 "9"
+set $ws10 "10"
+
+# Alterna entre workspaces
+bindsym $mod+1 workspace number $ws1
+bindsym $mod+2 workspace number $ws2
+bindsym $mod+3 workspace number $ws3
+bindsym $mod+4 workspace number $ws4
+bindsym $mod+5 workspace number $ws5
+bindsym $mod+6 workspace number $ws6
+bindsym $mod+7 workspace number $ws7
+bindsym $mod+8 workspace number $ws8
+bindsym $mod+9 workspace number $ws9
+bindsym $mod+0 workspace number $ws10
+
+# Move container focado para workspace
+bindsym $mod+Shift+1 move container to workspace number $ws1
+bindsym $mod+Shift+2 move container to workspace number $ws2
+bindsym $mod+Shift+3 move container to workspace number $ws3
+bindsym $mod+Shift+4 move container to workspace number $ws4
+bindsym $mod+Shift+5 move container to workspace number $ws5
+bindsym $mod+Shift+6 move container to workspace number $ws6
+bindsym $mod+Shift+7 move container to workspace number $ws7
+bindsym $mod+Shift+8 move container to workspace number $ws8
+bindsym $mod+Shift+9 move container to workspace number $ws9
+bindsym $mod+Shift+0 move container to workspace number $ws10
+
+# ==============================================
+# Reload, restart e sair do i3
+# ==============================================
+
+# Recarregar config
+bindsym $mod+Shift+c reload
+# Reiniciar i3 preservando layout
+bindsym $mod+Shift+r restart
+# Sair do i3 (logout da sessão X)
+bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'Você pressionou o atalho de saída. Quer realmente sair do i3? Isso encerrará sua sessão X.' -B 'Sim, sair' 'i3-msg exit'"
+
+# ==============================================
+# Modo de redimensionamento de janelas
+# ==============================================
+
+mode "resize" {
+        bindsym j resize shrink width 10 px or 10 ppt
+        bindsym k resize grow height 10 px or 10 ppt
+        bindsym l resize shrink height 10 px or 10 ppt
+        bindsym semicolon resize grow width 10 px or 10 ppt
+
+        bindsym Left resize shrink width 10 px or 10 ppt
+        bindsym Down resize grow height 10 px or 10 ppt
+        bindsym Up resize shrink height 10 px or 10 ppt
+        bindsym Right resize grow width 10 px or 10 ppt
+
+        bindsym Return mode "default"
+        bindsym Escape mode "default"
+        bindsym $mod+r mode "default"
+}
+
+bindsym $mod+r mode "resize"
+
+# ==============================================
+# Barra de status
+# ==============================================
+
+bar {
+        status_command i3status
+        # Aqui você pode adicionar cor, fonte, position etc
+        # colors {
+        #     background #222222
+        #     statusline #ffffff
+        #     separator  #666666
+        #     focused_workspace  #4c7899 #285577 #ffffff
+        # }
+}
+
+# ==============================================
+# Layout de teclado e papel de parede
+# ==============================================
+
+# Layout brasileiro ABNT2
+exec --no-startup-id setxkbmap -layout br -variant abnt2
+
+# Papel de parede
+exec --no-startup-id feh --bg-scale ~/Downloads/1920854.jpg
+
+# ==============================================
+# Extras comuns que você pode adicionar
+# ==============================================
+
+# Transparência e sombras via picom
+# exec --no-startup-id picom --experimental-backends -b
+
+# Alternativa de wallpaper dinâmica
+# exec --no-startup-id nitrogen --restore
+
+
+# ---------------
+# AJUSTES VISUAIS
+# ---------------
+
+# Removar barra de título e ajustar bordas
+new_window pixel
+new_float pixel
+
+
+# ==============================================
+# Fim do arquivo
+# ==============================================

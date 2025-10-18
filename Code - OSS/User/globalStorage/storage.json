@@ -1,0 +1,117 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "fc25057f2435eabbe1128a479908d8e92f0f411b7e15d2d48e37fee477d68957",
+    "telemetry.devDeviceId": "cd91f172-3cc7-4f91-b1fd-93421d9de22d",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/Thorin/Estudo/GitCurso/Mercado"
+            },
+            {
+                "folderUri": "file:///home/Thorin/projetos/venv"
+            },
+            {
+                "folderUri": "file:///home/Thorin/projetos/BaixarSong"
+            },
+            {
+                "folderUri": "file:///home/Thorin/Estudo/100DaysPY"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1758992587293"
+            },
+            {
+                "backupFolder": "1759007303908"
+            },
+            {
+                "backupFolder": "1759080431441"
+            },
+            {
+                "backupFolder": "1759084404648"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/Thorin/Estudo/GitCurso/Mercado": "__default__profile__",
+            "file:///home/Thorin/projetos/venv": "__default__profile__",
+            "file:///home/Thorin/projetos/BaixarSong": "__default__profile__",
+            "file:///home/Thorin/Estudo/100DaysPY": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1759007303908": "__default__profile__",
+            "1759080431441": "__default__profile__",
+            "1759084404648": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#101116",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#ffffff",
+            "background": "#101116",
+            "editorBackground": "#101116",
+            "titleBarBackground": "#140009",
+            "activityBarBackground": "#101116",
+            "activityBarBorder": "#101116",
+            "sideBarBackground": "#0a0b0e",
+            "sideBarBorder": "#101116",
+            "statusBarBackground": "rgba(29, 0, 10, 0.9)",
+            "statusBarBorder": "#ff0055",
+            "statusBarNoFolderBackground": "rgba(29, 0, 10, 0.9)"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/Thorin/Estudo/100DaysPY",
+            "backupPath": "/home/Thorin/.config/Code - OSS/Backups/7f01d87f4772834964453ed698014fc1",
+            "uiState": {
+                "mode": 0,
+                "x": 0,
+                "y": 0,
+                "width": 1366,
+                "height": 750
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "3435156fa737a5f32d0564fc480187c4": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "fa0643adcf2bc6679d595ad4cc701288": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "a33452901f8958f2787bc0ea907caf42": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "85d24428aca3e1458854fa54929554ad": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

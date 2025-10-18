@@ -1,0 +1,28 @@
+2025-09-27 18:07:31.569 [info] Extension host with pid 6107 started
+2025-09-27 18:07:31.744 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-09-27 18:07:31.800 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-27 18:07:32.116 [info] Eager extensions activated
+2025-09-27 18:07:32.132 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 18:07:32.135 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 18:07:42.526 [info] Extension host terminating: renderer closed the MessagePort
+2025-09-27 18:07:42.530 [info] Extension host with pid 6107 exiting with code 0
+2025-09-27 18:07:45.566 [info] Extension host with pid 6160 started
+2025-09-27 18:07:45.566 [info] Skipping acquiring lock for /home/Thorin/.config/Code - OSS/User/workspaceStorage/fa0643adcf2bc6679d595ad4cc701288.
+2025-09-27 18:07:45.608 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-09-27 18:07:45.651 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-27 18:07:45.874 [info] Eager extensions activated
+2025-09-27 18:07:45.990 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 18:07:45.992 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 18:07:48.682 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2025-09-27 18:08:03.523 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-27 18:08:23.120 [info] Extension host terminating: renderer closed the MessagePort
+2025-09-27 18:08:23.148 [info] Extension host with pid 6160 exiting with code 0
+2025-09-27 18:08:25.931 [info] Extension host with pid 6215 started
+2025-09-27 18:08:25.962 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-09-27 18:08:25.978 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-09-27 18:08:25.979 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-27 18:08:26.278 [info] Eager extensions activated
+2025-09-27 18:08:26.282 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 18:08:26.284 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 18:14:21.446 [info] Extension host terminating: renderer closed the MessagePort
+2025-09-27 18:14:21.473 [info] Extension host with pid 6215 exiting with code 0

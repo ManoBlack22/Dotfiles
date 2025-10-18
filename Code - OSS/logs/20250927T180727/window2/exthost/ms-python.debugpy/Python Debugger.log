@@ -1,0 +1,23 @@
+2025-09-28 19:26:15.855 [error] sendDebugpySuccessActivationTelemetry() failed. [Error: Extension 'ms-python.debugpy' CANNOT use API proposal: portsAttributes.
+Its package.json#enabledApiProposals-property declares:  but NOT portsAttributes.
+ The missing proposal MUST be added and you must start in extension development mode or use the following command line switch: --enable-proposed-api ms-python.debugpy
+	at T (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:106:33255)
+	at Object.registerPortAttributesProvider (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:199:122496)
+	at t.registerDebugger (/home/Thorin/.vscode-oss/extensions/ms-python.debugpy-2025.10.0-linux-x64/dist/extension.js:2:846623)
+	at e.activate (/home/Thorin/.vscode-oss/extensions/ms-python.debugpy-2025.10.0-linux-x64/dist/extension.js:2:1098154)
+	at $y.kb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:116:15342)
+	at $y.jb (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:116:15087)
+	at file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:116:13245
+	at async _b.n (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+	at async _b.m (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+	at async _b.l (file:///usr/lib/code/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)]
+2025-09-28 19:26:48.700 [info] Resolving launch configuration with substituted variables
+2025-09-28 19:26:48.802 [info] DAP Server launched with command: /home/Thorin/Estudo/100DaysPY/venv/bin/python /home/Thorin/.vscode-oss/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy/adapter
+2025-09-28 19:26:59.933 [info] Resolving launch configuration with substituted variables
+2025-09-28 19:26:59.939 [info] DAP Server launched with command: /home/Thorin/Estudo/100DaysPY/venv/bin/python /home/Thorin/.vscode-oss/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy/adapter
+2025-09-28 19:27:17.909 [info] Resolving launch configuration with substituted variables
+2025-09-28 19:27:17.915 [info] DAP Server launched with command: /home/Thorin/Estudo/100DaysPY/venv/bin/python /home/Thorin/.vscode-oss/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy/adapter
+2025-09-28 19:27:42.988 [info] Resolving launch configuration with substituted variables
+2025-09-28 19:27:42.995 [info] DAP Server launched with command: /home/Thorin/Estudo/100DaysPY/venv/bin/python /home/Thorin/.vscode-oss/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy/adapter
+2025-09-28 19:28:42.450 [info] Resolving launch configuration with substituted variables
+2025-09-28 19:28:42.456 [info] DAP Server launched with command: /home/Thorin/Estudo/100DaysPY/venv/bin/python /home/Thorin/.vscode-oss/extensions/ms-python.debugpy-2025.10.0-linux-x64/bundled/libs/debugpy/adapter

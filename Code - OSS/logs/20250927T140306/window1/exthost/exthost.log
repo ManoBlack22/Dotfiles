@@ -1,0 +1,9 @@
+2025-09-27 14:03:10.540 [info] Extension host with pid 4730 started
+2025-09-27 14:03:11.253 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-27 14:03:11.819 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2025-09-27 14:03:11.877 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-27 14:03:12.176 [info] Eager extensions activated
+2025-09-27 14:03:12.241 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 14:03:12.243 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-27 14:50:16.729 [info] Extension host terminating: renderer closed the MessagePort
+2025-09-27 14:50:16.741 [info] Extension host with pid 4730 exiting with code 0

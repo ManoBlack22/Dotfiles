@@ -1,0 +1,13 @@
+# Verifica se é interativo
+[[ $- != *i* ]] && return
+
+# Aliases
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+
+# Prompt (opcional, se quiser manter o formato do Bash)
+# PS1='[\u@\h \W]\$ '
+
+# Variáveis de ambiente
+export QUTE_TRANS_SOURCE=auto
+export QUTE_TRANS_TARGET=pt

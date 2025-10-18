@@ -1,0 +1,1 @@
+2025-09-28 19:26:49.709 [error] Failed to set sticky bit on /tmp/Thorin-code-oss-zsh: Error: ENOENT: no such file or directory, chmod '/tmp/Thorin-code-oss-zsh'
